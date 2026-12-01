@@ -1,5 +1,8 @@
 # ClimoCal — log (newest first)
 
+## 2026-12-01 (pm) — City lists A to Z
+- Johnny: "should the cities when you click see all be alpha?" Yes: each region's list is now sorted by name in `renderCityList` (61431cf). The Popular row keeps its own order. Pushed on his "Yes, push".
+
 ## 2026-12-01 — Buena Park added (reader request)
 - An Instagram follower asked Johnny to add ZIP 90620. That ZIP is Buena Park, California (zippopotam.us). Added "Buena Park" to the US list in `data/city-seed.json`, ran `build-locations.js` (Open-Meteo: Buena Park, California, pop 83,270, America/Los_Angeles), generated locally (111 calendars).
 - Pushed on Johnny's "Yes, push" (cc107fa, rebased onto the three typical-weather commits). Deploy run 46722240663 green. Live check: `/calendars/buena-park.ics` returns 200 with 15 forecast days in °F; the city is in the live page's list.
