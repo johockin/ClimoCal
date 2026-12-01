@@ -290,7 +290,9 @@ function renderCityList(locations) {
       `<details class="region" data-region="${escape(region)}">`,
       `  <summary><span class="region-name">${escape(region)}</span><span class="see-all"><span class="when-closed">See all ${cities.length}</span><span class="when-open">Close</span></span></summary>`,
       `  <div class="region-cities">`,
-      ...cities.map(c => `    ${chip(c)}`),
+      // A to Z inside a region: the Popular row already leads with the big cities
+      ...[...cities].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }))
+        .map(c => `    ${chip(c)}`),
       `  </div>`,
       `</details>`
     ].join('\n'))
