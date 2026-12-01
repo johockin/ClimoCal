@@ -405,6 +405,15 @@
     "region": "United States"
   },
   {
+    "name": "Buena Park",
+    "slug": "buena-park",
+    "lat": 33.8675,
+    "lon": -117.9981,
+    "timezone": "America/Los_Angeles",
+    "country": "US",
+    "region": "United States"
+  },
+  {
     "name": "Mexico City",
     "slug": "mexico-city",
     "lat": 19.4285,
