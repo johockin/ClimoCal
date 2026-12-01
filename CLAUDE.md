@@ -3,11 +3,12 @@
 ## Status
 - Live at https://climocal.johnnyhockin.com (GitHub Pages, HTTPS enforced). Main search-traffic source for johnnyhockin.com ("add weather to apple calendar").
 - 2026-10-27 revival deployed: 110 cities, typical weather (≈) to 12 months, two-step landing page, Instagram feedback links, keepalive. Feeds verified live.
-- Typical weather: 66/110 cities as of 2026-10-29; `Build Typical Weather` adds ~18/day until done (~2026-11-01).
+- Typical weather: 110/110 cities (workflow commit adfaa56). Buena Park, the 111th city, gets its typical weather from the next daily `Build Typical Weather` run.
+- 2026-12-01: Buena Park, California added on an Instagram follower's request by ZIP 90620 (cc107fa, live and checked). 111 cities.
 - Blog refresh live at https://johnnyhockin.com/writing/ (2026-10-27; figure-size fix 701c78d). The writing template is now owned by the JH (Johnny-Brand) session (main 1197a7e); don't edit johnnyhockin.com writing files from here without checking with it.
 
 ## Next
-- [ ] ~2026-11-02: confirm typical weather reached 110/110
+- [ ] Confirm Buena Park has typical weather (≈ days past the forecast) after the next daily run
 - [ ] Click through Google Calendar one-click add with a signed-in account
 
 ## Map

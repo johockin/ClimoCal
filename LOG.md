@@ -1,5 +1,10 @@
 # ClimoCal — log (newest first)
 
+## 2026-12-01 — Buena Park added (reader request)
+- An Instagram follower asked Johnny to add ZIP 90620. That ZIP is Buena Park, California (zippopotam.us). Added "Buena Park" to the US list in `data/city-seed.json`, ran `build-locations.js` (Open-Meteo: Buena Park, California, pop 83,270, America/Los_Angeles), generated locally (111 calendars).
+- Pushed on Johnny's "Yes, push" (cc107fa, rebased onto the three typical-weather commits). Deploy run 46722240663 green. Live check: `/calendars/buena-park.ics` returns 200 with 15 forecast days in °F; the city is in the live page's list.
+- Done from the Planning chat (the ClimoCal session is closed). Typical weather had reached 110/110 (adfaa56); Buena Park's follows from the next daily run.
+
 ## 2026-10-29 — Session closed
 - JH (Johnny-Brand) session took over the johnnyhockin.com writing template (main 1197a7e, includes 701c78d). Earlier `writing-ascii` rebase note is moot. johnny said push: ClimoCal `main` pushed (fbf2def), deploy green, 110 cities live. Oct 28 + 29 scheduled runs all green (keepalive, generate, deploy, typical weather now 66/110).
 
