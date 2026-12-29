@@ -1,5 +1,9 @@
 # ClimoCal — log (newest first)
 
+## 2026-12-29 — Nagambie and Johor Bahru added (reader requests)
+- Two Instagram messages to Johnny: Nagambie, Victoria, Australia (@littlelakesidelife) and Johor Bahru, Malaysia (@annnn112333333). Added to `data/city-seed.json` (Oceania, Asia), `build-locations.js` (Open-Meteo: pop 1,881, Australia/Melbourne; pop 858,118, Asia/Kuala_Lumpur), and `build-normals.js --budget 700` on the Mac, so both have typical weather from the start (35 seconds, no need to wait for the daily run). 113 calendars generated; both new ones read: 15 forecast days, 351 typical.
+- Pushed on Johnny's "Live thank you" (f6d0881). Done from the Planning chat; the live check is in `planning-system/sessions/2026-12-29.md`.
+
 ## 2026-12-01 (pm) — City lists A to Z
 - Johnny: "should the cities when you click see all be alpha?" Yes: each region's list is now sorted by name in `renderCityList` (61431cf). The Popular row keeps its own order. Pushed on his "Yes, push".
 
