@@ -954,6 +954,15 @@
     "region": "Asia"
   },
   {
+    "name": "Johor Bahru",
+    "slug": "johor-bahru",
+    "lat": 1.4655,
+    "lon": 103.7578,
+    "timezone": "Asia/Kuala_Lumpur",
+    "country": "MY",
+    "region": "Asia"
+  },
+  {
     "name": "Sydney",
     "slug": "sydney",
     "lat": -33.8678,
@@ -996,6 +1005,15 @@
     "lon": 174.7635,
     "timezone": "Pacific/Auckland",
     "country": "NZ",
+    "region": "Oceania"
+  },
+  {
+    "name": "Nagambie",
+    "slug": "nagambie",
+    "lat": -36.7852,
+    "lon": 145.1538,
+    "timezone": "Australia/Melbourne",
+    "country": "AU",
     "region": "Oceania"
   }
 ]

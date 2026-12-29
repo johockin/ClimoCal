@@ -4,6 +4,6 @@
   ["Latin America", "", ["Mexico City|Mexico City@MX", "Guadalajara@MX", "Cancún|Cancún@MX", "São Paulo|São Paulo@BR", "Rio de Janeiro@BR", "Buenos Aires@AR", "Santiago@CL", "Lima@PE", "Bogotá|Bogotá@CO", "Medellín|Medellín@CO"]],
   ["Europe", "", ["London@GB", "Paris@FR", "Berlin@DE", "Madrid@ES", "Barcelona@ES", "Lisbon@PT", "Rome@IT", "Milan@IT", "Amsterdam@NL", "Brussels@BE", "Dublin@IE", "Edinburgh@GB", "Manchester@GB", "Copenhagen@DK", "Stockholm@SE", "Oslo@NO", "Helsinki@FI", "Reykjavík|Reykjavík@IS", "Vienna@AT", "Prague@CZ", "Budapest@HU", "Warsaw@PL", "Athens@GR", "Zurich|Zürich@CH", "Munich|München@DE", "Istanbul@TR"]],
   ["Middle East & Africa", "", ["Dubai@AE", "Tel Aviv@IL", "Cairo@EG", "Marrakesh|Marrakesh@MA", "Cape Town@ZA", "Johannesburg@ZA", "Nairobi@KE", "Lagos@NG"]],
-  ["Asia", "", ["Tokyo@JP", "Osaka@JP", "Seoul@KR", "Shanghai@CN", "Beijing@CN", "Hong Kong@HK", "Taipei@TW", "Singapore@SG", "Bangkok@TH", "Bali|Denpasar@ID", "Manila@PH", "Ho Chi Minh City@VN", "Kuala Lumpur@MY", "Mumbai@IN", "Delhi|New Delhi@IN", "Bangalore|Bengaluru@IN"]],
-  ["Oceania", "", ["Sydney@AU", "Melbourne@AU", "Brisbane@AU", "Perth@AU", "Auckland@NZ"]]
+  ["Asia", "", ["Tokyo@JP", "Osaka@JP", "Seoul@KR", "Shanghai@CN", "Beijing@CN", "Hong Kong@HK", "Taipei@TW", "Singapore@SG", "Bangkok@TH", "Bali|Denpasar@ID", "Manila@PH", "Ho Chi Minh City@VN", "Kuala Lumpur@MY", "Mumbai@IN", "Delhi|New Delhi@IN", "Bangalore|Bengaluru@IN", "Johor Bahru@MY"]],
+  ["Oceania", "", ["Sydney@AU", "Melbourne@AU", "Brisbane@AU", "Perth@AU", "Auckland@NZ", "Nagambie@AU"]]
 ]
